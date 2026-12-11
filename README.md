@@ -31,17 +31,21 @@ O aplicativo usa um catálogo incluído no APK. Ele dispensa configuração de A
 
 ### Pelo terminal
 
-Para gerar o APK, rodar os testes unitários e executar o lint, use o comando abaixo na raiz do projeto. Essas tarefas funcionam com o emulador desligado. Use `./gradlew` no Linux ou macOS.
+Configure `ANDROID_HOME` com a pasta indicada em **Android SDK Location** no **SDK Manager**.
+
+Para gerar o APK, rodar os testes unitários e executar o lint, use o comando abaixo na raiz do projeto. Essas tarefas funcionam com o emulador desligado. No Linux ou macOS, troque `.\gradlew.bat` por `sh ./gradlew` nos comandos desta seção.
 
 ```powershell
 .\gradlew.bat :app:assembleDebug :app:testDebugUnitTest :app:lintDebug
 ```
 
-Com um emulador iniciado ou um aparelho conectado, execute também o teste do fluxo entre as três telas.
+Com um emulador iniciado ou um aparelho conectado, você pode executar o teste automatizado do fluxo entre as três telas.
 
 ```powershell
 .\gradlew.bat :app:connectedDebugAndroidTest
 ```
+
+Se o teste mostrar `INSTALL_FAILED_ALREADY_EXISTS`, execute-o em um aparelho virtual novo.
 
 ## Telas e funcionamento
 

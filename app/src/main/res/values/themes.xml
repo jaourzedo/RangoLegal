@@ -1,14 +1,6 @@
 <resources>
-    <style name="Base.Theme.RangoLegal" parent="Theme.Material3.Light.NoActionBar">
-        <item name="colorPrimary">@color/rango_green</item>
-        <item name="colorOnPrimary">@color/rango_surface</item>
-        <item name="colorSecondary">@color/rango_terracotta</item>
-        <item name="colorSurface">@color/rango_surface</item>
-        <item name="colorOnSurface">@color/rango_text</item>
+    <style name="Theme.RangoLegal" parent="android:style/Theme.Material.Light.NoActionBar">
         <item name="android:windowBackground">@color/rango_cream</item>
-        <item name="android:fontFamily">sans-serif</item>
         <item name="android:windowLightStatusBar">true</item>
-        <item name="android:windowLightNavigationBar">true</item>
     </style>
-    <style name="Theme.RangoLegal" parent="Base.Theme.RangoLegal" />
 </resources>

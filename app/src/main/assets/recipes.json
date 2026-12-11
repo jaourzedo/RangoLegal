@@ -1,0 +1,76 @@
+[
+  {
+    "id": 1,
+    "name": "Omelete com tomate",
+    "description": "Douradinha, leve e cheia de sabor. Uma boa ideia para os dias corridos.",
+    "category": "PRONTA EM POUCOS MINUTOS",
+    "timeMinutes": 15,
+    "costCents": 800,
+    "servings": 2,
+    "image": "omelet",
+    "ingredients": [
+      "4 ovos",
+      "1 tomate picado",
+      "2 colheres (sopa) de leite",
+      "1 colher (sopa) de azeite",
+      "Sal e pimenta-do-reino a gosto",
+      "Manjericão ou cheiro-verde a gosto"
+    ],
+    "steps": [
+      "Bata os ovos com o leite, o sal e a pimenta em uma tigela.",
+      "Aqueça o azeite em uma frigideira antiaderente, em fogo médio. Acrescente o tomate e refogue por 2 minutos.",
+      "Despeje os ovos, reduza o fogo e tampe. Cozinhe por cerca de 5 minutos, até os ovos ficarem firmes.",
+      "Finalize com as ervas, divida em duas porções e sirva ainda quente."
+    ]
+  },
+  {
+    "id": 2,
+    "name": "Macarrão ao molho de tomate",
+    "description": "Um clássico que abraça: molho caseiro, manjericão e poucos ingredientes.",
+    "category": "ALMOÇO SEM COMPLICAÇÃO",
+    "timeMinutes": 25,
+    "costCents": 1200,
+    "servings": 2,
+    "image": "pasta",
+    "ingredients": [
+      "200 g de macarrão",
+      "1 xícara de molho de tomate",
+      "1 tomate picado",
+      "2 dentes de alho picados",
+      "1 colher (sopa) de azeite",
+      "Sal, pimenta-do-reino e manjericão a gosto"
+    ],
+    "steps": [
+      "Ferva água em uma panela, adicione sal e cozinhe o macarrão pelo tempo indicado na embalagem.",
+      "Enquanto isso, aqueça o azeite em outra panela. Refogue o alho rapidamente, sem deixar queimar.",
+      "Acrescente o tomate e o molho. Tempere com sal e pimenta e cozinhe em fogo baixo por 8 minutos.",
+      "Escorra o macarrão, misture ao molho e finalize com o manjericão. Divida em duas porções."
+    ]
+  },
+  {
+    "id": 3,
+    "name": "Panquecas de banana",
+    "description": "Um café da manhã caprichado, com a doçura da banana e um toque de canela.",
+    "category": "PARA COMEÇAR BEM O DIA",
+    "timeMinutes": 20,
+    "costCents": 700,
+    "servings": 2,
+    "image": "pancakes",
+    "ingredients": [
+      "2 bananas maduras (reserve meia para servir)",
+      "1 ovo",
+      "1/2 xícara de farinha de trigo",
+      "1/4 de xícara de leite",
+      "1 colher (chá) de fermento em pó",
+      "1 colher (chá) de óleo para untar",
+      "Canela a gosto"
+    ],
+    "steps": [
+      "Amasse uma banana e meia em uma tigela. Junte o ovo e o leite e misture bem.",
+      "Acrescente a farinha e a canela. Misture até obter uma massa uniforme e incorpore o fermento.",
+      "Unte uma frigideira antiaderente e aqueça em fogo baixo. Coloque pequenas porções de massa.",
+      "Quando surgirem bolhas e as bordas firmarem, vire e doure o outro lado. Repita com o restante da massa e sirva com a banana reservada em rodelas."
+    ],
+    "tip": "Use bananas bem maduras para deixar a massa mais doce."
+  }
+]

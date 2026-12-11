@@ -1,84 +1,46 @@
 <resources>
     <string name="app_name">RangoLegal</string>
-    <string name="first_fragment_label">RangoLegal</string>
-    <string name="second_fragment_label">Receita</string>
-    <string name="action_settings">Configurações</string>
-    <string name="home_eyebrow">FEITO EM CASA, SEM COMPLICAÇÃO</string>
+    <string name="back">Voltar</string>
     <string name="home_title">Comida boa.\nBolso feliz.</string>
     <string name="home_description">Receitas simples para comer bem e gastar menos.</string>
-    <string name="home_section">O que vamos preparar?</string>
-    <string name="home_count">3 receitas</string>
-    <string name="view_recipe">Ver receita</string>
+    <string name="recipes_heading">Receitas</string>
+    <string name="search_label">Buscar receitas</string>
+    <string name="clear_search">Limpar</string>
+    <string name="search_empty">Nenhuma receita encontrada</string>
+    <string name="search_empty_description">Tente outro nome ou limpe a busca.</string>
+    <string name="catalog_loading">Carregando receitas…</string>
+    <string name="catalog_error">Não foi possível carregar as receitas</string>
+    <string name="catalog_error_description">Tente ler o catálogo novamente.</string>
+    <string name="catalog_empty">O catálogo está vazio</string>
+    <string name="catalog_empty_description">Ainda não há receitas disponíveis.</string>
+    <string name="retry">Tentar novamente</string>
+    <string name="recipe_missing">Receita indisponível</string>
+    <string name="recipe_missing_description">Esta receita não está no catálogo.</string>
     <string name="cost_note">Custos ilustrativos por receita inteira. Os valores podem variar conforme os ingredientes e a região.</string>
     <string name="ingredients_heading">Ingredientes</string>
     <string name="preparation_heading">Modo de preparo</string>
-    <string name="preparation_caption">Um passo de cada vez. Vamos cozinhar?</string>
     <string name="time_label">Preparo</string>
     <string name="cost_label">Custo aprox.</string>
     <string name="servings_label">Rendimento</string>
-    <string name="back_to_recipes">Voltar às receitas</string>
-    <string name="ingredient_bullet">•  %1$s</string>
-    <string name="step_number">%1$02d</string>
-    <string name="open_recipe">Abrir %1$s, preparo em %2$s, custo aproximado de %3$s</string>
-    <string name="omelet_title">Omelete com tomate</string>
-    <string name="omelet_description">Douradinha, leve e cheia de sabor. Uma boa ideia para os dias corridos.</string>
-    <string name="omelet_category">PRONTA EM POUCOS MINUTOS</string>
-    <string name="omelet_time">15 min</string>
-    <string name="omelet_cost">R$ 8,00</string>
-    <string name="omelet_servings">2 porções</string>
-    <string name="pasta_title">Macarrão ao molho de tomate</string>
-    <string name="pasta_description">Um clássico que abraça: molho caseiro, manjericão e poucos ingredientes.</string>
-    <string name="pasta_category">ALMOÇO SEM COMPLICAÇÃO</string>
-    <string name="pasta_time">25 min</string>
-    <string name="pasta_cost">R$ 12,00</string>
-    <string name="pasta_servings">2 porções</string>
-    <string name="pancakes_title">Panquecas de banana</string>
-    <string name="pancakes_description">Um café da manhã caprichado, com a doçura da banana e um toque de canela.</string>
-    <string name="pancakes_category">PARA COMEÇAR BEM O DIA</string>
-    <string name="pancakes_time">20 min</string>
-    <string name="pancakes_cost">R$ 7,00</string>
-    <string name="pancakes_servings">2 porções</string>
-    <string-array name="omelet_ingredients">
-        <item>4 ovos</item>
-        <item>1 tomate picado</item>
-        <item>2 colheres (sopa) de leite</item>
-        <item>1 colher (sopa) de azeite</item>
-        <item>Sal e pimenta-do-reino a gosto</item>
-        <item>Manjericão ou cheiro-verde a gosto</item>
-    </string-array>
-    <string-array name="omelet_steps">
-        <item>Bata os ovos com o leite, o sal e a pimenta em uma tigela.</item>
-        <item>Aqueça o azeite em uma frigideira antiaderente, em fogo médio. Acrescente o tomate e refogue por 2 minutos.</item>
-        <item>Despeje os ovos, reduza o fogo e tampe. Cozinhe por cerca de 5 minutos, até os ovos ficarem firmes.</item>
-        <item>Finalize com as ervas, divida em duas porções e sirva ainda quente.</item>
-    </string-array>
-    <string-array name="pasta_ingredients">
-        <item>200 g de macarrão</item>
-        <item>1 xícara de molho de tomate</item>
-        <item>1 tomate picado</item>
-        <item>2 dentes de alho picados</item>
-        <item>1 colher (sopa) de azeite</item>
-        <item>Sal, pimenta-do-reino e manjericão a gosto</item>
-    </string-array>
-    <string-array name="pasta_steps">
-        <item>Ferva água em uma panela, adicione sal e cozinhe o macarrão pelo tempo indicado na embalagem.</item>
-        <item>Enquanto isso, aqueça o azeite em outra panela. Refogue o alho rapidamente, sem deixar queimar.</item>
-        <item>Acrescente o tomate e o molho. Tempere com sal e pimenta e cozinhe em fogo baixo por 8 minutos.</item>
-        <item>Escorra o macarrão, misture ao molho e finalize com o manjericão. Divida em duas porções.</item>
-    </string-array>
-    <string-array name="pancakes_ingredients">
-        <item>2 bananas maduras (reserve meia para servir)</item>
-        <item>1 ovo</item>
-        <item>1/2 xícara de farinha de trigo</item>
-        <item>1/4 de xícara de leite</item>
-        <item>1 colher (chá) de fermento em pó</item>
-        <item>1 colher (chá) de óleo para untar</item>
-        <item>Canela a gosto</item>
-    </string-array>
-    <string-array name="pancakes_steps">
-        <item>Amasse uma banana e meia em uma tigela. Junte o ovo e o leite e misture bem.</item>
-        <item>Acrescente a farinha e a canela. Misture até obter uma massa uniforme e incorpore o fermento.</item>
-        <item>Unte uma frigideira antiaderente e aqueça em fogo baixo. Coloque pequenas porções de massa.</item>
-        <item>Quando surgirem bolhas e as bordas firmarem, vire e doure o outro lado. Repita com o restante da massa e sirva com a banana reservada em rodelas.</item>
-    </string-array>
+    <string name="time_minutes">%1$d min</string>
+    <string name="time_unknown">Tempo não informado</string>
+    <string name="ingredient_bullet">• %1$s</string>
+    <string name="step_number">%1$d.</string>
+    <string name="recipe_tip">Dica</string>
+    <string name="start_preparation">Começar preparo</string>
+    <string name="step_progress">Passo %1$d de %2$d</string>
+    <string name="previous_step">Passo anterior</string>
+    <string name="next_step">Próximo passo</string>
+    <string name="finish_preparation">Concluir preparo</string>
+    <string name="preparation_done">Receita pronta!</string>
+    <string name="preparation_empty">Modo de preparo indisponível</string>
+    <string name="back_to_recipe">Voltar à receita</string>
+    <plurals name="recipe_count">
+        <item quantity="one">%1$d receita</item>
+        <item quantity="other">%1$d receitas</item>
+    </plurals>
+    <plurals name="serving_count">
+        <item quantity="one">%1$d porção</item>
+        <item quantity="other">%1$d porções</item>
+    </plurals>
 </resources>
